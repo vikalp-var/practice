@@ -1,4 +1,4 @@
-body {
+/* body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
@@ -10,4 +10,43 @@ body {
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+} */
+
+.container {
+  width: 400px;
+  margin: 0 auto;
+  height: 20px;
+  border: 1px solid black;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: blue;
+  width: 100%;
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 10px 0;
+}
+.toast.success {
+  background-color: #d4edda;
+  color: #155724;
+}
+.toast.error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+.toast.warning {
+  background-color: #fff3cd;
+  color: #856404;
 }
